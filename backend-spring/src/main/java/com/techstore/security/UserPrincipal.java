@@ -40,6 +40,10 @@ public class UserPrincipal implements UserDetails {
         return id;
     }
     
+    public String getEmail() {
+        return email;
+    }
+    
     public String getRol() {
         return rol;
     }

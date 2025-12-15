@@ -1,5 +1,6 @@
 package com.techstore.model;
 
+import com.fasterxml.jackson.annotation.JsonIgnore;
 import jakarta.persistence.*;
 import jakarta.validation.constraints.DecimalMin;
 import jakarta.validation.constraints.Min;
@@ -25,6 +26,7 @@ public class DetalleBoleta {
     @NotNull(message = "La boleta es obligatoria")
     @ManyToOne(fetch = FetchType.LAZY)
     @JoinColumn(name = "id_boleta", nullable = false)
+    @JsonIgnore
     private Boleta boleta;
     
     @NotNull(message = "El producto es obligatorio")
